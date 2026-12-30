@@ -1,6 +1,8 @@
 <p align="center">
-  <img src="banner.svg" alt="Hi I'm Riaaz. Full-Stack Software Developer" width="100%">
+  <img src="banner.svg" alt="Hi I'm Riaaz" width="100%">
 </p>
+
+<h3 align="center">Full-Stack Software Developer</h3>
 
 <table>
 <tbody>
