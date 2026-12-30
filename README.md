@@ -9,17 +9,17 @@
 
 ### About me
 
-- Working across <img src="https://img.shields.io/badge/frontend-238636?style=flat-square" alt="frontend" width="68" align="absmiddle"> and <img src="https://img.shields.io/badge/backend-238636?style=flat-square" alt="backend" width="68" align="absmiddle">
-- In IT since <img src="https://img.shields.io/badge/2019-238636?style=flat-square" alt="2019" width="44" align="absmiddle"> and professionally since <img src="https://img.shields.io/badge/2026-238636?style=flat-square" alt="2026" width="44" align="absmiddle">
-- Learning by <img src="https://img.shields.io/badge/experimenting-238636?style=flat-square" alt="experimenting" width="107" align="absmiddle"> with new technologies
+- Working across **frontend** and **backend**
+- In IT since **2019**, professionally since **2026**
+- Learning by **experimenting** with new technologies
 
 </td>
 <td width="1000" valign="top">
 
 ### Goal and focus
 
-- Goal: develop <img src="https://img.shields.io/badge/good_software-238636?style=flat-square" alt="good software" width="107" align="absmiddle">
-- Focus: <img src="https://img.shields.io/badge/scalability-238636?style=flat-square" alt="scalability" width="78" align="absmiddle"> <img src="https://img.shields.io/badge/security-238636?style=flat-square" alt="security" width="64" align="absmiddle"> <img src="https://img.shields.io/badge/generic_code-238636?style=flat-square" alt="generic code" width="97" align="absmiddle">
+- Goal: develop **good software**
+- Focus: **scalability**, **security**, **generic code**
 
 </td>
 </tr>
