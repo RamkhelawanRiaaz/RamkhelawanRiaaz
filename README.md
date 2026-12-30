@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.svg" alt="Hi I'm Riaaz" width="80%">
+  <img src="banner.svg" alt="Hi I'm Riaaz" width="70%">
 </p>
 
 <h3 align="center">Full-Stack Software Developer</h3>
