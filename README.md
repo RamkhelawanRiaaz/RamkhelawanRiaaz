@@ -2,42 +2,92 @@
   <img src="banner.svg" alt="Hi I'm Riaaz" width="100%">
 </p>
 
-<h3 align="center">Full-stack software developer</h3>
+<h3 align="center">Full-Stack Software Developer</h3>
 
-I have been in IT since 2019, and doing it professionally since 2026. Along the way I've been experimenting with different technologies and learning new concepts.
+<table>
+<tr>
+<td width="2000">
 
-### Frameworks I can work with
+### About me
 
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?logo=laravel&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-3BABC3?logo=flask&logoColor=white)
-![Fastify](https://img.shields.io/badge/Fastify-000000?logo=fastify&logoColor=white)
+Full-stack software developer with a background in IT since 2019, working professionally since 2026. I work across both frontend and backend, and I have built up my skills through hands-on experimentation with a range of technologies and concepts.
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="2000">
+
+### Frameworks
+
+![Laravel](https://img.shields.io/badge/Laravel-21262d?style=for-the-badge&logo=laravel&logoColor=FF2D20)
+![Next.js](https://img.shields.io/badge/Next.js-21262d?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-21262d?style=for-the-badge&logo=flask&logoColor=3BABC3)
+![Fastify](https://img.shields.io/badge/Fastify-21262d?style=for-the-badge&logo=fastify&logoColor=white)
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="2000">
 
 ### Frontend
 
-![HTML](https://img.shields.io/badge/HTML-E34F26?logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-663399?logo=css&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![HTML](https://img.shields.io/badge/HTML-21262d?style=for-the-badge&logo=html5&logoColor=E34F26)
+![CSS](https://img.shields.io/badge/CSS-21262d?style=for-the-badge&logo=css&logoColor=A47BDB)
+![React](https://img.shields.io/badge/React-21262d?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-21262d?style=for-the-badge&logo=typescript&logoColor=3178C6)
+![JavaScript](https://img.shields.io/badge/JavaScript-21262d?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="2000">
 
 ### Backend
 
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
-![APIs](https://img.shields.io/badge/APIs-444444)
+![Node.js](https://img.shields.io/badge/Node.js-21262d?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E)
+![PHP](https://img.shields.io/badge/PHP-21262d?style=for-the-badge&logo=php&logoColor=9A9FD6)
+![SQL](https://img.shields.io/badge/SQL-21262d?style=for-the-badge)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-21262d?style=for-the-badge&logo=postgresql&logoColor=6C8FF0)
+![API](https://img.shields.io/badge/API-21262d?style=for-the-badge)
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="2000">
 
 ### Additional languages
 
-![Java](https://img.shields.io/badge/Java-437291?logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-21262d?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-21262d?style=for-the-badge&logo=python&logoColor=5A9FD4)
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="2000">
 
 ### Tools
 
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC)
-![Git](https://img.shields.io/badge/Git-F03C2E?logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?logo=claude&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-21262d?style=for-the-badge)
+![Git](https://img.shields.io/badge/Git-21262d?style=for-the-badge&logo=git&logoColor=F03C2E)
+![GitHub](https://img.shields.io/badge/GitHub-21262d?style=for-the-badge&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-21262d?style=for-the-badge&logo=docker&logoColor=2496ED)
+![Claude Code](https://img.shields.io/badge/Claude_Code-21262d?style=for-the-badge&logo=claude&logoColor=D97757)
+
+</td>
+</tr>
+</table>
